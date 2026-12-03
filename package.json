@@ -1,0 +1,22 @@
+{
+  "name": "betbros-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "API de betbros",
+  "main": "src/infrastructure/server.js",
+  "scripts": {
+    "start": "node src/infrastructure/server.js",
+    "dev": "node --watch src/infrastructure/server.js",
+    "test": "jest"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.3.2"
+  }
+}
